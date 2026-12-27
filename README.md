@@ -1,4 +1,5 @@
 # Distant Horizons Android Bridge (DHZB)
+![DHZB Icon](dhzb-icon.png)
 
 An experimental Android ARM64 compatibility bridge for Distant Horizons.
 
