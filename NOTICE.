@@ -1,0 +1,38 @@
+DHZB - Distant Horizons Android Bridge
+Copyright (c) 2026 Dirt ice.
+
+ORIGINAL DHZB CODE
+
+The original code developed for DHZB is protected by a custom
+All Rights Reserved license.
+
+Personal use of the original, unmodified DHZB binary is permitted
+under the conditions described in the root LICENSE file.
+
+THIRD-PARTY COMPONENTS
+
+DHZB includes third-party components that remain subject to
+their respective licenses:
+
+1. zstd-jni
+   Version: 1.6.0-1
+   License: BSD 2-Clause License
+   Repository: https://github.com/luben/zstd-jni
+
+2. sqlite-jdbc
+   Version: 3.53.2.1
+   License: Apache License 2.0
+   Repository: https://github.com/xerial/sqlite-jdbc
+
+3. SQLite JDBC additional source notice
+   Original author: David Crawshaw
+   License: BSD-style license
+   Notice file: LICENSE.zentus
+
+Third-party components are excluded from the custom All Rights
+Reserved license governing the original DHZB code.
+
+Their original copyright notices, license texts, and applicable
+attribution requirements must be preserved.
+
+For further information, see THIRD-PARTY-NOTICES.md.
