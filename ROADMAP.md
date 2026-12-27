@@ -6,9 +6,9 @@ DHZB is an experimental Android ARM64 compatibility bridge for Distant Horizons.
 
 Developer: Dirt ice
 
-# Current Release
+## Current Release
 
-## 0.2.0 Beta — Released
+### 0.2.0 Beta — Released
 
 - First successful public release.
 - Android ARM64-compatible Zstandard native library.
@@ -19,20 +19,20 @@ Developer: Dirt ice
 - Minecraft 1.21.5 compatibility target.
 - Distant Horizons 3.5.0 compatibility target.
 
-# Development History
+## Development History
 
-## 0.1.0 — Failed Development Version
+### 0.1.0 — Failed Development Version
 
 - Unsuccessful internal development version.
 - Never publicly released.
 - Not available for download.
 - Superseded by the successful 0.2.0 Beta development.
 
-# Planned Releases
+## Planned Releases
 
-## 0.3.0 — Compatibility Expansion
+### 0.3.0 — Compatibility Expansion
 
-### Planned goals:
+**Planned goals:**
 
 - Investigate support for additional Minecraft versions.
 - Improve Android ARM64 compatibility.
@@ -41,9 +41,9 @@ Developer: Dirt ice
 - Investigate compatibility with newer Distant Horizons versions.
 - Improve Fabric and NeoForge support.
 
-## 0.4.0 — Stability and Optimization
+### 0.4.0 — Stability and Optimization
 
-### Planned goals:
+**Planned goals:**
 
 - Improve runtime stability.
 - Optimize native library loading.
@@ -51,9 +51,9 @@ Developer: Dirt ice
 - Improve compatibility with Android Java launchers.
 - Investigate performance improvements.
 
-## 0.5.0 — Extended Compatibility Testing
+### 0.5.0 — Extended Compatibility Testing
 
-### Planned goals:
+**Planned goals:**
 
 - Test additional Minecraft versions.
 - Test newer Distant Horizons releases where technically possible.
@@ -61,9 +61,9 @@ Developer: Dirt ice
 - Improve compatibility documentation.
 - Address issues discovered during testing.
 
-## 1.0.0 — Stable Release Goal
+### 1.0.0 — Stable Release Goal
 
-### Long-term goals:
+**Long-term goals:**
 
 - Stable Android ARM64 compatibility.
 - Reliable native library loading.
@@ -74,12 +74,12 @@ Developer: Dirt ice
 
 ## Minecraft Version Support
 
-### Current compatibility target:
+**Current compatibility target:**
 
 - Minecraft 1.21.5.
 - Distant Horizons 3.5.0.
 
-### Future compatibility goals:
+**Future compatibility goals:**
 
 - Investigate additional Minecraft versions.
 - Investigate compatibility with newer Distant Horizons releases.
@@ -107,8 +107,8 @@ Support for other Minecraft versions is planned, but not guaranteed. Each versio
 
 Bug reports, compatibility results, and suggestions are welcome.
 
-## Please read:
+# Please read:
 
-- "FAQ.md" (FAQ.md)
-- "SUPPORT.md" (SUPPORT.md)
-- "CONTRIBUTING.md" (CONTRIBUTING.md)
+- [FAQ.md](FAQ.md)
+- [SUPPORT.md](SUPPORT.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
