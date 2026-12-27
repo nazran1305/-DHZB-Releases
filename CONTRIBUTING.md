@@ -2,66 +2,129 @@
 
 Thank you for your interest in Distant Horizons Android Bridge (DHZB).
 
-DHZB is an independently developed project. Contributions that help improve compatibility, stability, and documentation are welcome.
+DHZB is an experimental Android ARM64 compatibility bridge for Distant Horizons.
 
-# 1. Ways to Contribute
-
-You can contribute by:
-
-- Reporting bugs and crashes.
-- Testing DHZB on different Android ARM64 devices.
-- Sharing compatibility results.
-- Suggesting improvements and new features.
-- Improving documentation.
-- Providing detailed troubleshooting information.
-
-# 2. Bug Reports
-
-Before reporting a bug, check the existing documentation and provide the information requested in "SUPPORT.md".
-
-Include relevant Minecraft logs and crash reports whenever possible.
-
-# 3. Compatibility Testing
-
-When testing DHZB, please provide:
-
-- Device model.
-- Processor and architecture.
-- Android version.
-- Minecraft version.
-- Mod loader and version.
-- Java runtime version.
-- Distant Horizons version.
-- DHZB version.
-- Test results and observed issues.
-
-# 4. Suggestions and Feedback
-
-Suggestions are welcome.
-
-Please explain the problem, the proposed improvement, and why it would be useful.
-
-# 5. Source Code and Distribution
-
-The DHZB source code is maintained privately by the developer.
-
-Public availability of DHZB binary releases does not grant permission to:
-
-- Modify the original DHZB binary.
-- Create or distribute derivative versions.
-- Redistribute or re-upload DHZB files.
-- Claim authorship or ownership of DHZB.
-
-All contributions must respect the project's license and applicable third-party licenses.
-
-# 6. Respectful Communication
-
-Please be respectful when submitting reports, feedback, or suggestions.
-
-Clear and accurate information helps improve DHZB.
+**Developer:** Dirt ice
 
 ---
 
-Developer: Dirt ice
+## How to Contribute
 
-Project: Distant Horizons Android Bridge (DHZB)
+Although the original DHZB source code is private, community contributions are welcome in the following areas:
+
+- Bug reports.
+- Android device compatibility testing.
+- Minecraft version compatibility testing.
+- Fabric and NeoForge testing.
+- Documentation improvements.
+- Feature suggestions.
+- Performance feedback.
+
+## Bug Reports
+
+Before submitting a bug report:
+
+1. Check the [FAQ](FAQ.md).
+2. Check the [Support Guide](SUPPORT.md).
+3. Make sure you are using the correct DHZB version.
+4. Collect your Minecraft logs.
+
+Please include:
+
+- DHZB version.
+- Minecraft version.
+- Distant Horizons version.
+- Mod loader and version.
+- Android device model.
+- Android version.
+- Java version.
+- Crash log or latest.log.
+
+## Compatibility Testing
+
+Testing on additional Android ARM64 devices is appreciated.
+
+When sharing test results, include:
+
+| Information | Details |
+|---|---|
+| Device | Device model |
+| Chipset | CPU / GPU |
+| Android | Android version |
+| Minecraft | Minecraft version |
+| DHZB | DHZB version |
+| Mod Loader | Fabric / NeoForge |
+| Result | Working / Failed |
+
+Please distinguish confirmed results from untested compatibility.
+
+## Feature Requests
+
+Feature suggestions are welcome.
+
+Please explain:
+
+- The proposed feature.
+- Why it would be useful.
+- The Minecraft version involved.
+- Relevant technical details.
+
+Feature requests are evaluated based on technical feasibility and development priorities.
+
+## Documentation Contributions
+
+Suggestions for improving documentation are welcome.
+
+Relevant documents include:
+
+- README.md
+- FAQ.md
+- SUPPORT.md
+- ROADMAP.md
+- CHANGELOG.md
+- ANDROID-INSTALLATION.md
+
+## Source Code and Licensing
+
+> [!IMPORTANT]
+> The original DHZB source code is private and is not open for public modification.
+
+The public repository provides official binary releases and documentation.
+
+Without prior written permission from the copyright holder, users may not:
+
+- Modify the original DHZB.
+- Create or distribute derivative versions.
+- Redistribute or re-upload DHZB binaries.
+- Sell or commercially redistribute DHZB.
+- Claim authorship or ownership of DHZB.
+
+Third-party components remain subject to their respective licenses.
+
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Code of Conduct
+
+Please:
+
+- Be respectful.
+- Provide accurate information.
+- Avoid misleading compatibility claims.
+- Do not publish malicious or modified binaries as official DHZB releases.
+- Respect the project's license.
+
+## Official Resources
+
+- [GitHub Releases](https://github.com/nazran1305/-DHZB-Releases/releases)
+- [README](README.md)
+- [FAQ](FAQ.md)
+- [SUPPORT](SUPPORT.md)
+- [SECURITY](SECURITY.md)
+- [ROADMAP](ROADMAP.md)
+- [CHANGELOG](CHANGELOG.md)
+
+---
+
+**Project:** Distant Horizons Android Bridge (DHZB)
+
+**Developer:** Dirt ice
