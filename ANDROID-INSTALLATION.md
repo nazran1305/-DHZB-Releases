@@ -1,74 +1,156 @@
-# DHZB - Android Installation Guide
+# DHZB Android Installation Guide
 
-This guide explains how to install Distant Horizons Android Bridge (DHZB) on Android devices using Minecraft Java launchers.
+Complete installation guide for Distant Horizons Android Bridge (DHZB).
 
-# 1. Requirements
+**Developer:** Dirt ice
+
+---
+
+## 1. Requirements
 
 Before installing DHZB, make sure you have:
 
-- An Android ARM64 device.
+| Component | Requirement |
+|---|---|
+| Minecraft | 1.21.5 |
+| Distant Horizons | 3.5.0 |
+| Java | 21 or newer |
+| Android Architecture | ARM64 |
+| Mod Loader | Fabric or NeoForge |
+| DHZB | 0.2.0 Beta |
+
+> [!WARNING]
+> DHZB is experimental software. Compatibility with devices and configurations outside the tested environment is not guaranteed.
+
+## 2. Download DHZB
+
+Download the official release:
+
+[**DHZB GitHub Releases**](https://github.com/nazran1305/-DHZB-Releases/releases)
+
+Choose the correct file:
+
+| Mod Loader | File |
+|---|---|
+| Fabric | `DHZB-Fabric-0.2.0.jar` |
+| NeoForge | `DHZB-NeoForge-0.2.0.jar` |
+
+> [!IMPORTANT]
+> Use only the build that matches your Minecraft mod loader.
+
+## 3. Install Required Mods
+
+Make sure the following components are installed:
+
 - Minecraft Java Edition 1.21.5.
-- Java 21 or newer.
-- Fabric Loader or NeoForge.
 - Distant Horizons 3.5.0.
-- DHZB 0.2.0 Beta.
+- Fabric Loader or NeoForge.
+- Java 21 or newer.
 
-# 2. Download DHZB
+DHZB is a compatibility bridge and does not replace Distant Horizons.
 
-Visit the official GitHub Releases page:
+## 4. Install DHZB
 
-https://github.com/nazran1305/-DHZB-Releases/releases
+1. Download the appropriate DHZB JAR.
+2. Open your Android Minecraft Java launcher.
+3. Open the Minecraft instance or game directory.
+4. Find the `mods` folder.
+5. Put the DHZB JAR inside the `mods` folder.
+6. Make sure Distant Horizons is also installed.
+7. Launch Minecraft.
 
-Choose the correct build:
+## 5. Android Launcher Notes
 
-- Fabric: "DHZB-Fabric-0.2.0.jar"
-- NeoForge: "DHZB-NeoForge-0.2.0.jar"
+DHZB is intended for Android ARM64 environments.
 
-Download only the build matching your mod loader.
+Possible launcher environments include:
 
-# 3. Install DHZB
+- Zalith Launcher.
+- Other Android launchers capable of running Minecraft Java Edition.
 
-1. Open your Minecraft launcher.
-2. Open the Minecraft game directory.
-3. Find the "mods" folder.
-4. Copy the downloaded DHZB JAR into the "mods" folder.
-5. Make sure Distant Horizons 3.5.0 is also installed.
-6. Launch Minecraft.
+> [!NOTE]
+> Launcher compatibility is not guaranteed. Different launchers may handle native libraries differently.
 
-# 4. Recommended Android Launchers
+## 6. Verify Installation
 
-DHZB is intended for Android ARM64 environments running Minecraft Java Edition.
+After launching Minecraft:
 
-Examples of Android launchers include:
+1. Open the Mods menu if available.
+2. Check whether Distant Horizons and DHZB are loaded.
+3. Enter a world.
+4. Check the Minecraft logs for DHZB initialization messages.
+5. Verify that Distant Horizons functions correctly.
 
-- Zalith Launcher
-- Other compatible Minecraft Java Android launchers.
+If Minecraft crashes, check `latest.log` and the crash report.
 
-Launcher compatibility may vary.
+## 7. Troubleshooting
 
-# 5. Important Notes
+### Minecraft crashes during startup
+
+Possible causes:
+
+- Incorrect Minecraft version.
+- Incorrect mod loader.
+- Unsupported Java version.
+- Missing Distant Horizons dependency.
+- Android native library loading problems.
+- Conflicting mods.
+
+Verify the requirements before trying again.
+
+### DHZB does not appear in the Mods menu
+
+Check:
+
+- The JAR is inside the correct `mods` folder.
+- The downloaded file is not corrupted.
+- You selected the correct mod loader build.
+- Your launcher is using the intended Minecraft instance.
+
+### Native library loading error
+
+Android environments may handle native libraries differently from desktop Linux.
+
+If an error occurs, provide:
+
+- Device model.
+- Android version.
+- CPU architecture.
+- Launcher name and version.
+- Minecraft logs.
+
+## 8. Known Limitations
 
 - DHZB is experimental beta software.
-- Use the correct Fabric or NeoForge build.
-- Do not install both builds together in the same game instance.
-- Performance depends on your device and Minecraft configuration.
-- This project has been tested on a limited number of Android devices.
-- DHZB does not guarantee compatibility with every Android device.
+- Android device compatibility may vary.
+- Performance depends on hardware and Minecraft settings.
+- Only Minecraft 1.21.5 is currently the compatibility target.
+- Other Minecraft versions require separate testing.
+- Some other mods may have their own Android compatibility problems.
 
-# 6. Troubleshooting
+## 9. Version History
 
-If Minecraft crashes or DHZB does not work:
+| Version | Status |
+|---|---|
+| 0.1.0 | Failed internal development — Never released |
+| 0.2.0 Beta | First successful public release |
 
-1. Verify that you are using Minecraft 1.21.5.
-2. Verify that Distant Horizons 3.5.0 is installed.
-3. Check that Java 21 or newer is selected.
-4. Make sure you downloaded the correct loader version.
-5. Check the Minecraft log for errors.
+> [!CAUTION]
+> DHZB 0.1.0 was an unsuccessful internal development version. It was never publicly released and is not available for download.
 
-7. Credits
+## 10. Support
 
-Developer: Dirt ice
+If you encounter problems, visit:
 
-Project: Distant Horizons Android Bridge (DHZB)
+- [FAQ](FAQ.md)
+- [Support Guide](SUPPORT.md)
+- [Security Policy](SECURITY.md)
+- [GitHub Releases](https://github.com/nazran1305/-DHZB-Releases/releases)
 
-Thank you for using DHZB!
+When reporting an issue, include your Minecraft logs and device information.
+
+---
+
+**Project:** Distant Horizons Android Bridge (DHZB)
+
+**Developer:** Dirt ice
