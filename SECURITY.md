@@ -1,55 +1,91 @@
 # DHZB Security Policy
 
-# Supported Versions
+Security policy for Distant Horizons Android Bridge (DHZB).
 
-The following version is currently supported for security-related reports:
+**Developer:** Dirt ice
 
-Version : 0.2.0 Beta                                    
-Status  : Current public release
+---
 
-Older internal development versions are not publicly supported.
+## Supported Versions
 
-# Reporting a Security Vulnerability
+The following version is currently supported for security-related reports.
+
+| Version | Status |
+|---|---|
+| 0.2.0 Beta | Supported |
+| 0.1.0 | Failed development version — Never released |
+
+> [!IMPORTANT]
+> Version 0.1.0 was an unsuccessful internal development version and was never publicly released. Version 0.2.0 Beta is the first successful public release.
+
+## Reporting a Security Vulnerability
 
 If you discover a potential security vulnerability in DHZB, please report it responsibly.
 
-Include:
+Do not publicly disclose the vulnerability before the developer has had an opportunity to investigate it.
+
+When reporting a security issue, include:
 
 - DHZB version.
 - Minecraft version.
+- Distant Horizons version.
 - Mod loader and version.
-- Android device and version.
-- A clear description of the vulnerability.
-- Steps to reproduce the issue, if possible.
+- Android device model.
+- Android version.
+- Java version.
+- Description of the vulnerability.
+- Steps to reproduce the issue.
 - Relevant logs or evidence.
 
-# Responsible Disclosure
+## Responsible Disclosure
 
-Please avoid publicly sharing details of an unpatched security vulnerability.
+Please follow these guidelines:
 
-Allow the developer reasonable time to investigate and address the issue before making technical details public.
+1. Do not exploit vulnerabilities against other users.
+2. Do not access data belonging to other users.
+3. Do not publicly publish sensitive vulnerability details before investigation.
+4. Provide enough information to reproduce the issue.
+5. Allow reasonable time for investigation and a possible fix.
 
-# Security Considerations
+## Security Scope
 
-- Download DHZB only from the official GitHub Releases page.
-- Use the correct build for your mod loader.
-- Do not install modified or unofficial DHZB binaries.
-- Review third-party component licenses and notices.
+Security reports may concern:
+
+- DHZB code.
+- Native library loading.
+- Runtime extraction of native libraries.
+- Android ARM64 compatibility.
+- Potential unsafe file operations.
+- Unexpected behavior caused by DHZB.
+
+Third-party components have their own maintainers and security policies.
+
+## Third-Party Components
+
+DHZB includes third-party components.
+
+Their security issues may need to be reported to their respective maintainers.
+
+See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Important Notes
+
 - DHZB is experimental beta software.
+- Security and compatibility are not guaranteed.
+- Always download DHZB from the official release repository.
+- Avoid downloading modified or unofficial DHZB binaries.
 
-# Official Project Links
+## Official Resources
 
-Releases:
-
-https://github.com/nazran1305/-DHZB-Releases/releases
-
-Repository:
-
-https://github.com/nazran1305/-DHZB-Releases
+- [GitHub Releases](https://github.com/nazran1305/-DHZB-Releases/releases)
+- [README](README.md)
+- [FAQ](FAQ.md)
+- [SUPPORT](SUPPORT.md)
+- [ROADMAP](ROADMAP.md)
+- [CHANGELOG](CHANGELOG.md)
 
 ---
 
-Developer: Dirt ice
----
-Project: Distant Horizons Android Bridge (DHZB)
----
+**Project:** Distant Horizons Android Bridge (DHZB)
+
+**Developer:** Dirt ice
