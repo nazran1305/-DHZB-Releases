@@ -1,78 +1,129 @@
-# DHZB - Support and Bug Reports
+# DHZB Support
 
-Thank you for using Distant Horizons Android Bridge (DHZB).
+Welcome to the official support documentation for Distant Horizons Android Bridge (DHZB).
 
-This document explains how to report bugs, crashes, and compatibility problems.
-
-# 1. Before Reporting a Problem
-
-Please make sure that:
-
-- You are using DHZB 0.2.0 Beta.
-- Your Minecraft version is 1.21.5.
-- You have Distant Horizons 3.5.0 installed.
-- You are using Java 21 or newer.
-- You installed the correct Fabric or NeoForge build.
-
-# 2. Information to Include
-
-When reporting a problem, provide:
-
-- Android device model.
-- Android version.
-- Processor architecture.
-- Minecraft version.
-- Mod loader and version.
-- Java runtime version.
-- Distant Horizons version.
-- DHZB version.
-- Launcher name and version.
-
-# :3. Crash Reports and Logs
-
-If Minecraft crashes, please provide:
-
-- The latest Minecraft log ("latest.log").
-- The crash report, if available.
-- A short explanation of what happened before the crash.
-
-Remove personal information from logs before sharing them.
-
-# 4. How to Report a Bug
-
-When reporting a bug, explain:
-
-1. What you were doing.
-2. What you expected to happen.
-3. What actually happened.
-4. Whether the problem happens every time.
-5. Any troubleshooting steps you have already tried.
-
-# 5. Compatibility Reports
-
-Reports from different Android devices are welcome.
-
-Please include your device specifications and launcher information so compatibility issues can be investigated.
-
-# 6. Important Notes
-
-- DHZB is experimental beta software.
-- Not every issue is necessarily caused by DHZB.
-- Performance and compatibility may vary between devices.
-- Please be respectful and provide accurate information when reporting problems.
-
-# 7. Project Links
-
-Official releases:
-
-https://github.com/nazran1305/-DHZB-Releases/releases
-
-Project repository:
-
-https://github.com/nazran1305/-DHZB-Releases
+**Developer:** Dirt ice
 
 ---
 
-Developer: Dirt ice
+## Before Requesting Support
 
-Project: Distant Horizons Android Bridge (DHZB)
+Before reporting a problem, make sure:
+
+- [ ] You are using the correct DHZB build.
+- [ ] Your Minecraft version is 1.21.5.
+- [ ] Distant Horizons version is 3.5.0.
+- [ ] Java version is 21 or newer.
+- [ ] Your device uses Android ARM64.
+- [ ] You have checked the [FAQ](FAQ.md).
+- [ ] You have checked the [Installation Guide](ANDROID-INSTALLATION.md).
+
+## Supported Environment
+
+| Component | Version |
+|---|---|
+| DHZB | 0.2.0 Beta |
+| Minecraft | 1.21.5 |
+| Distant Horizons | 3.5.0 |
+| Java | 21+ |
+| Architecture | Android ARM64 |
+| Fabric | Supported |
+| NeoForge | Supported |
+
+> [!WARNING]
+> Compatibility with other Minecraft versions and environments is not guaranteed.
+
+## Reporting a Bug
+
+When reporting a bug, please provide:
+
+1. DHZB version.
+2. Minecraft version.
+3. Distant Horizons version.
+4. Mod loader and version.
+5. Android device model.
+6. Android version.
+7. Java version.
+8. Description of the problem.
+9. Crash log or latest.log.
+
+## Bug Report Template
+
+Copy and complete this template:
+
+    DHZB Bug Report
+
+    DHZB Version:
+    Minecraft Version:
+    Distant Horizons Version:
+    Mod Loader:
+    Mod Loader Version:
+
+    Device Model:
+    Android Version:
+    CPU / Chipset:
+    RAM:
+
+    Java Version:
+    Launcher:
+
+    Problem Description:
+
+    Steps to Reproduce:
+
+    Expected Result:
+
+    Actual Result:
+
+    Crash Log / latest.log:
+
+## Known Limitations
+
+- DHZB is experimental beta software.
+- Device compatibility may vary.
+- Performance depends on the device and Minecraft configuration.
+- Additional Minecraft versions have not been confirmed.
+- Some Android environments may have native library loading limitations.
+
+## What Is Not a DHZB Bug?
+
+Some problems may originate from:
+
+- Minecraft itself.
+- Distant Horizons.
+- Android Java launchers.
+- Other installed mods.
+- Device hardware or system limitations.
+
+Please include logs so the source of the problem can be investigated.
+
+## Feature Requests
+
+Suggestions are welcome.
+
+When requesting a feature, explain:
+
+- What feature you want.
+- Why it would be useful.
+- Which Minecraft version it should support.
+- Any relevant technical information.
+
+## Security Issues
+
+For security-related problems, follow [SECURITY.md](SECURITY.md).
+
+Avoid publicly sharing sensitive information.
+
+## Official Resources
+
+- [GitHub Releases](https://github.com/nazran1305/-DHZB-Releases/releases)
+- [README](README.md)
+- [FAQ](FAQ.md)
+- [ROADMAP](ROADMAP.md)
+- [CHANGELOG](CHANGELOG.md)
+- [Third-Party Notices](THIRD-PARTY-NOTICES.md)
+
+---
+
+**Project:** Distant Horizons Android Bridge (DHZB)  
+**Developer:** Dirt ice
